@@ -1,0 +1,2 @@
+Ik heb de app gedeployed met Heroku. Hier heb ik voor gekozen omdat ik dit ook heb gebruikt met Project: Tech, dus ik wist al hoe dit werkte. Ik heb via de website een nieuwe app toegevoegd en deze gekoppeld aan mijn Github repository. 
+https://berrydex.herokuapp.com/
