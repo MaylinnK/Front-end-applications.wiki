@@ -1,0 +1,2 @@
+Voor we met deze opdracht begonnen wist ik eigenlijk helemaal niets over React. Ik had wel rondgevraagd aan andere studenten wat het precies is en of het net als EJS of Nunjucks is, maar van de antwoorden op deze vragen kreeg ik eigenlijk alleen maar meer vragen.  
+-Het eerste probleem waar ik tegenaan liep was dat ik de eerste les miste en daarom zonder kennis over de basics aan React moest beginnen. Ik heb meerdere keren hulp nodig gehad van de docent die eigenlijk zo'n beetje alle code moest herschrijven omdat het niet zo werkte in React.
