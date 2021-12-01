@@ -47,4 +47,5 @@ function textData(berry) {
     d3.select("#smoothness").html(data[berry].smoothness)
     d3.select("#dryness").html(data[berry].soil_dryness)
   }
-~~~
+~~~  
+Ik had deze code ook nog in components op willen splitsen, maar ik had geen tijd meer om uit te zoeken hoe ik dit ging doen.
