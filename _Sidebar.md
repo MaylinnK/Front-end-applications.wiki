@@ -9,6 +9,7 @@
 ## :grapes: Reflectie
 * [Problemen](https://github.com/MaylinnK/Front-end-applications/wiki/Problemen)
 * [Nog te doen](https://github.com/MaylinnK/Front-end-applications/wiki/Nog-te-doen)
+* [Bronnen](https://github.com/MaylinnK/Front-end-applications/wiki/Bronnen)
 
 ## :grapes: Logboek
 * [Week 1](https://github.com/MaylinnK/Front-end-applications/wiki/Week-1)
