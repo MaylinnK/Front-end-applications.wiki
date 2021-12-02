@@ -2,8 +2,11 @@
 
 ## :grapes: Frontend Applications
 * [Concept](https://github.com/MaylinnK/Front-end-applications/wiki/Concept)
+* [React](https://github.com/MaylinnK/Front-end-applications/wiki/React)
 * [Deployment](https://github.com/MaylinnK/Front-end-applications/wiki/Deployment)
 * [Uitleg BerryDex code](https://github.com/MaylinnK/Front-end-applications/wiki/Uitleg-BerryDex-code)
+
+## :grapes: Reflectie
 * [Problemen](https://github.com/MaylinnK/Front-end-applications/wiki/Problemen)
 * [Nog te doen](https://github.com/MaylinnK/Front-end-applications/wiki/Nog-te-doen)
 
