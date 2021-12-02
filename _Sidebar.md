@@ -1,6 +1,6 @@
 ## :grapes: [Home](https://github.com/MaylinnK/Front-end-applications/wiki)
 
-## :grapes: Frontend Data
+## :grapes: Frontend Applications
 * [Concept](https://github.com/MaylinnK/Front-end-applications/wiki/Concept)
 * [Deployment](https://github.com/MaylinnK/Front-end-applications/wiki/Deployment)
 * [Code](https://github.com/MaylinnK/Front-end-applications/wiki/Code)
