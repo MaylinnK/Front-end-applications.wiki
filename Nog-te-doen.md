@@ -18,7 +18,7 @@ function textData(berry) {
 * Werken met ThreeJS. Ik wist al dat ik hier niet aan toe zou komen met deze opdracht, aangezien ik al veel vastliep met React. Toch wil ik nog wel onderzoeken hoe ThreeJS werkt, misschien voor een SRP.
 
 
-**Nog te doen aan de visualisatie:**  
+### Nog te doen aan de visualisatie:  
 - Animaties voor de grafiek. Hierbij wilde ik dat de lijnen meebewegen op het moment dat je op een andere berry klikt.
 - Animaties voor de tekst. Hierbij wilde ik dat de letters 1 voor 1 ingetypt worden als je op een nieuwe berry klikt, zodat het wat meer dat matrix gevoel geeft.
 - Animaties voor het inladen. Hierbij wilde ik een korte loading screen maken die bijvoorbeeld zegt "Getting berry data", met een ronddraaiende berry of een progressbar. Vervolgens zouden de radiobuttons 1 voor 1 in beeld komen met een animatie van width: 0px naar width: 180px. (niet te langzaam, anders wordt het storend)
