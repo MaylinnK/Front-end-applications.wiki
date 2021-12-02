@@ -4,6 +4,7 @@
 * [Concept](https://github.com/MaylinnK/Front-end-applications/wiki/Concept)
 * [React](https://github.com/MaylinnK/Front-end-applications/wiki/React)
 * [Deployment](https://github.com/MaylinnK/Front-end-applications/wiki/Deployment)
+* [Peer feedback](https://github.com/MaylinnK/Front-end-applications/wiki/Peer-feedback)
 * [Uitleg BerryDex code](https://github.com/MaylinnK/Front-end-applications/wiki/Uitleg-BerryDex-code)
 
 ## :grapes: Reflectie
