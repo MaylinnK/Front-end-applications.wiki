@@ -49,3 +49,6 @@ function textData(berry) {
   }
 ~~~  
 Ik had deze code ook nog in components op willen splitsen, maar ik had geen tijd meer om uit te zoeken hoe ik dit ging doen.
+
+# Dag 9 (2 december)
+Documentatie afgemaakt
