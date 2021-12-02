@@ -1,0 +1,5 @@
+* React – A JavaScript library for building user interfaces. (z.d.). React. Geraadpleegd op 2 december 2021, van https://reactjs.org/
+* Reason · Reason lets you write simple, fast and quality type safe code while leveraging both the JavaScript & OCaml ecosystems. (z.d.). Reason. Geraadpleegd op 2 december 2021, van https://reasonml.github.io/
+* Weber, S. (2021, 29 november). The last guide to the useEffect Hook you’ll ever need. LogRocket Blog. Geraadpleegd op 2 december 2021, van https://blog.logrocket.com/guide-to-react-useeffect-hook/
+* W3Schools Free Online Web Tutorials. (z.d.). W3Schools. Geraadpleegd op 2 december 2021, van https://www.w3schools.com/
+* Stack Overflow - Where Developers Learn, Share, & Build Careers. (z.d.). Stack Overflow. Geraadpleegd op 2 december 2021, van https://stackoverflow.com/
